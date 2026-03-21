@@ -62,7 +62,7 @@ Cleaned structure"""
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="chizaRam1@",
+    password="xxxxxx",
     database="crime_db"
 )
 
